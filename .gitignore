@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+AGENTS.md
+.DS_Store
+.env
+build/
+coverage/
