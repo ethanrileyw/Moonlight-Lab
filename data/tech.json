@@ -1,0 +1,23 @@
+{
+  "web2": [
+    "Next.js + Tailwind + Supabase",
+    "Express + Prisma + PostgreSQL",
+    "Vue 3 + Pinia + Cloudflare Workers",
+    "Django + HTMX + SQLite",
+    "Flutter + Firebase + REST"
+  ],
+  "web3": [
+    "Hardhat + Ethers.js + Solidity",
+    "Foundry + IPFS + Sismo",
+    "Rust + Substrate + Polkadot JS",
+    "Rust + Anchor + Solana",
+    "NEAR + AssemblyScript + RainbowKit"
+  ],
+  "hybrid": [
+    "Tauri + Rust + Rust-based analytics",
+    "SvelteKit + Supabase + wallet connect",
+    "Electron + Node + OrbitDB",
+    "Vite + Fastify + Ceramic",
+    "Remix + Clerk + L2 relay"
+  ]
+}
