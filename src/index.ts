@@ -1,4 +1,2 @@
-/**
- * Entry point placeholder for LunarWorkshop.
- */
-export const status = 'ready';
+export * from './generator';
+export * from './cli';
