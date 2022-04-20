@@ -1,4 +1,5 @@
 import { generateIdea } from './generator';
+import { stashIdea } from './journal';
 
 async function logIdea() {
   const idea = await generateIdea();
@@ -10,6 +11,10 @@ async function logIdea() {
   console.log(`Domain: ${idea.domain}`);
   console.log(`Tech: ${idea.tech}`);
   console.log(`Next: ${idea.followUp}`);
+  if (process.argv.includes('--journal')) {
+    const entry = await stashIdea(idea);
+    console.log(`Stored journal entry: ${entry}`);
+  }
 }
 
 if (require.main === module) {
