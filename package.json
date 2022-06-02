@@ -1,0 +1,16 @@
+{
+  "name": "lunarworkshop",
+  "version": "0.1.0",
+  "description": "A solo-side idea generator that mixes web2/web3 blueprints and keeps a diary",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "node ./src/cli.ts",
+    "journal": "node ./src/cli.ts --journal"
+  },
+  "keywords": ["lunar", "ideas", "generator", "diary"],
+  "author": "ethanrileyw",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^4.8"
+  }
+}
